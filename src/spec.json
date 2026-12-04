@@ -1,0 +1,538 @@
+{
+  "title": "Monitoraggio riscossione avvisi IMU",
+  "description": "Applicativo interno per seguire accertamenti contabili, avvisi, incassi e scadenze, con riepiloghi per ruolo e attenzione alla distinzione tra tributo accertato e sanzioni e interessi riscossi per cassa.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "cruscotto-riscossione",
+      "title": "Cruscotto riscossione",
+      "description": "Sintesi operativa al 04/12/2026. Il selettore di ruolo consente di consultare priorità e indicatori per Ufficio tributi, Ragioneria o Segretario. Gli incassi sono ripartiti proporzionalmente tra tributo, sanzioni e interessi; solo la quota tributo riduce l'accertamento.",
+      "metrics": [
+        {
+          "label": "Scadenze nei prossimi 30 giorni",
+          "value": "18 avvisi"
+        },
+        {
+          "label": "Rate scadute non pagate",
+          "value": "7 rate"
+        },
+        {
+          "label": "Avvisi da sollecitare",
+          "value": "12"
+        },
+        {
+          "label": "Da affidare ad AdER",
+          "value": "9"
+        },
+        {
+          "label": "Incassi da abbinare a mano",
+          "value": "4"
+        },
+        {
+          "label": "Riscosso per cassa: sanzioni e interessi",
+          "value": "€ 31.480"
+        }
+      ],
+      "columns": [
+        "Ambito",
+        "Indicatore",
+        "Valore",
+        "Nota"
+      ],
+      "rows": [
+        [
+          "Ufficio tributi",
+          "Scadenze entro 30 giorni",
+          "18 avvisi",
+          "Termini di pagamento, rate e affidamenti"
+        ],
+        [
+          "Ufficio tributi",
+          "Rate scadute non pagate",
+          "7 rate",
+          "Verificare rischio decadenza"
+        ],
+        [
+          "Ufficio tributi",
+          "Da sollecitare",
+          "12 avvisi",
+          "Priorità per data di scadenza"
+        ],
+        [
+          "Ufficio tributi",
+          "Da affidare ad AdER",
+          "9 avvisi",
+          "Termine di pagamento + 30 giorni"
+        ],
+        [
+          "Ufficio tributi",
+          "Incassi da abbinare a mano",
+          "4 reversali",
+          "Parziali, eccedenti o non riconosciute"
+        ],
+        [
+          "Ragioneria",
+          "Residuo fino a 1 anno",
+          "€ 198.300",
+          "Tributo da riscuotere"
+        ],
+        [
+          "Ragioneria",
+          "Residuo da 1 a 3 anni",
+          "€ 214.900",
+          "Tributo da riscuotere"
+        ],
+        [
+          "Ragioneria",
+          "Residuo oltre 3 anni",
+          "€ 161.800",
+          "Tributo da riscuotere"
+        ],
+        [
+          "Segretario",
+          "Riscossione per anno di emissione",
+          "2024: 34%",
+          "Percentuale sul tributo accertato"
+        ],
+        [
+          "Segretario",
+          "Riscossione per anno di emissione",
+          "2025: 22%",
+          "Percentuale sul tributo accertato"
+        ],
+        [
+          "Segretario",
+          "Riscossione per anno di emissione",
+          "2026: 11%",
+          "Percentuale sul tributo accertato"
+        ],
+        [
+          "Segretario",
+          "Avvisi a rischio prescrizione",
+          "3 avvisi",
+          "Soglia configurabile: predefinita 5 anni"
+        ],
+        [
+          "Segretario",
+          "Contenzioso aperto",
+          "2 avvisi · € 24.600",
+          "Importi trasferiti agli accertamenti di tipo Contenzioso"
+        ]
+      ],
+      "form": [
+        "Ambito",
+        "Indicatore",
+        "Valore",
+        "Nota"
+      ]
+    },
+    {
+      "id": "accertamenti-contabili",
+      "title": "Accertamenti contabili",
+      "description": "Elenco delle liste di avvisi notificate e dei relativi residui. In contabilità viene accertato solo il tributo. Il dettaglio di ogni lista mostra gli avvisi collegati e il riepilogo per fase.",
+      "metrics": [
+        {
+          "label": "Liste contabili",
+          "value": "4"
+        },
+        {
+          "label": "Tributo accertato",
+          "value": "€ 624.200"
+        },
+        {
+          "label": "Riscosso complessivo tributo",
+          "value": "€ 49.200"
+        },
+        {
+          "label": "Residuo tributo",
+          "value": "€ 575.000"
+        }
+      ],
+      "columns": [
+        "Numero accertamento",
+        "Esercizio",
+        "Tipo",
+        "Descrizione",
+        "Accertato tributo",
+        "Riscosso competenza",
+        "Riscosso residui",
+        "Residuo tributo"
+      ],
+      "rows": [
+        [
+          "2024/512",
+          "2024",
+          "Ordinario",
+          "IMU anno d'imposta 2020 · lista notificata ottobre 2024",
+          "€ 186.400",
+          "€ 12.600",
+          "€ 12.000",
+          "€ 161.800"
+        ],
+        [
+          "2025/638",
+          "2025",
+          "Ordinario",
+          "IMU anno d'imposta 2021 · lista notificata novembre 2025",
+          "€ 214.900",
+          "€ 9.500",
+          "€ 0",
+          "€ 205.400"
+        ],
+        [
+          "2026/741",
+          "2026",
+          "Ordinario",
+          "IMU anno d'imposta 2022 · lista notificata ottobre 2026",
+          "€ 198.300",
+          "€ 2.400",
+          "€ 0",
+          "€ 195.900"
+        ],
+        [
+          "2026/899",
+          "2026",
+          "Contenzioso",
+          "Avvisi trasferiti a seguito di ricorso",
+          "€ 24.600",
+          "€ 0",
+          "€ 0",
+          "€ 24.600"
+        ],
+        [
+          "2024/512",
+          "2024",
+          "Ordinario",
+          "Riscossione complessiva 13,2%",
+          "€ 186.400",
+          "€ 12.600",
+          "€ 12.000",
+          "€ 161.800"
+        ],
+        [
+          "2025/638",
+          "2025",
+          "Ordinario",
+          "Riscossione complessiva 4,4%",
+          "€ 214.900",
+          "€ 9.500",
+          "€ 0",
+          "€ 205.400"
+        ],
+        [
+          "2026/741",
+          "2026",
+          "Ordinario",
+          "Riscossione complessiva 1,2%",
+          "€ 198.300",
+          "€ 2.400",
+          "€ 0",
+          "€ 195.900"
+        ],
+        [
+          "2026/899",
+          "2026",
+          "Contenzioso",
+          "Importo trasferito da liste ordinarie",
+          "€ 24.600",
+          "€ 0",
+          "€ 0",
+          "€ 24.600"
+        ]
+      ],
+      "form": [
+        "Numero accertamento",
+        "Esercizio",
+        "Tipo",
+        "Descrizione",
+        "Accertato tributo",
+        "Riscosso competenza",
+        "Riscosso residui",
+        "Residuo tributo"
+      ]
+    },
+    {
+      "id": "avvisi-esecutivi",
+      "title": "Avvisi esecutivi",
+      "description": "Elenco consultabile e filtrabile per fase, anno d'imposta, accertamento e scadenza. La ricerca può usare numero avviso o contribuente. Le scadenze sono calcolate dalla data di notifica; l'allerta di prescrizione usa la soglia configurabile.",
+      "metrics": [
+        {
+          "label": "Avvisi monitorati",
+          "value": "25"
+        },
+        {
+          "label": "In rateizzazione",
+          "value": "5"
+        },
+        {
+          "label": "In contenzioso",
+          "value": "2"
+        },
+        {
+          "label": "Affidati ad AdER",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Numero avviso",
+        "Contribuente",
+        "Anno d'imposta",
+        "Fase",
+        "Accertamento collegato",
+        "Notifica",
+        "Tributo",
+        "Residuo totale"
+      ],
+      "rows": [
+        [
+          "AV-24-0187",
+          "Lumo Riva",
+          "2020",
+          "Chiuso · incassato",
+          "2024/512",
+          "10/10/2024",
+          "€ 1.240",
+          "€ 0"
+        ],
+        [
+          "AV-24-0214",
+          "Nubi Selva",
+          "2020",
+          "In rateizzazione",
+          "2024/512",
+          "18/10/2024",
+          "€ 2.480",
+          "€ 1.360"
+        ],
+        [
+          "AV-24-0259",
+          "Vela Bruma",
+          "2020",
+          "Affidato ad AdER",
+          "2024/512",
+          "28/10/2024",
+          "€ 3.100",
+          "€ 2.860"
+        ],
+        [
+          "AV-25-0312",
+          "Lumo Quercia",
+          "2021",
+          "In contenzioso",
+          "2026/899",
+          "06/11/2025",
+          "€ 4.200",
+          "€ 4.200"
+        ],
+        [
+          "AV-25-0348",
+          "Nubi Riva",
+          "2021",
+          "Sollecitato",
+          "2025/638",
+          "14/11/2025",
+          "€ 1.780",
+          "€ 1.780"
+        ],
+        [
+          "AV-25-0391",
+          "Vela Selva",
+          "2021",
+          "Pagato con sanzioni ridotte",
+          "2025/638",
+          "26/11/2025",
+          "€ 980",
+          "€ 0"
+        ],
+        [
+          "AV-26-0440",
+          "Lumo Bruma",
+          "2022",
+          "In termine",
+          "2026/741",
+          "12/10/2026",
+          "€ 2.150",
+          "€ 2.150"
+        ],
+        [
+          "AV-26-0476",
+          "Nubi Quercia",
+          "2022",
+          "Da affidare ad AdER",
+          "2026/741",
+          "21/10/2026",
+          "€ 3.600",
+          "€ 3.600"
+        ],
+        [
+          "AV-26-0503",
+          "Vela Riva",
+          "2022",
+          "In rateizzazione",
+          "2026/741",
+          "29/10/2026",
+          "€ 1.520",
+          "€ 1.120"
+        ],
+        [
+          "AV-26-0538",
+          "Lumo Selva",
+          "2022",
+          "In contenzioso",
+          "2026/899",
+          "04/11/2026",
+          "€ 2.800",
+          "€ 2.800"
+        ]
+      ],
+      "form": [
+        "Numero avviso",
+        "Contribuente",
+        "Anno d'imposta",
+        "Fase",
+        "Accertamento collegato",
+        "Notifica",
+        "Tributo",
+        "Residuo totale"
+      ]
+    },
+    {
+      "id": "scadenze-avvisi",
+      "title": "Scadenze e avvisi automatici",
+      "description": "Calendario operativo delle scadenze per pagamento o ricorso, rate, affidamento e prescrizione. La data del termine ordinario è calcolata a 60 giorni dalla notifica; l'affidamento è previsto dopo ulteriori 30 giorni dal termine.",
+      "metrics": [
+        {
+          "label": "Scadenze entro 30 giorni",
+          "value": "18"
+        },
+        {
+          "label": "Rate in scadenza",
+          "value": "6"
+        },
+        {
+          "label": "Affidamenti entro 30 giorni",
+          "value": "9"
+        },
+        {
+          "label": "Avvisi prossimi alla prescrizione",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Tipo scadenza",
+        "Numero avviso",
+        "Contribuente",
+        "Fase",
+        "Importo residuo",
+        "Promemoria"
+      ],
+      "rows": [
+        [
+          "06/12/2026",
+          "Rata",
+          "AV-24-0214",
+          "Nubi Selva",
+          "In rateizzazione",
+          "€ 1.360",
+          "Seconda rata non pagata: verificare rischio decadenza"
+        ],
+        [
+          "08/12/2026",
+          "Pagamento o ricorso",
+          "AV-26-0440",
+          "Lumo Bruma",
+          "In termine",
+          "€ 2.150",
+          "Termine di 60 giorni dalla notifica"
+        ],
+        [
+          "10/12/2026",
+          "Rata",
+          "AV-26-0503",
+          "Vela Riva",
+          "In rateizzazione",
+          "€ 1.120",
+          "Rata in scadenza"
+        ],
+        [
+          "12/12/2026",
+          "Sollecito",
+          "AV-25-0348",
+          "Nubi Riva",
+          "Sollecitato",
+          "€ 1.780",
+          "Verificare mancato pagamento"
+        ],
+        [
+          "15/12/2026",
+          "Affidamento ad AdER",
+          "AV-26-0476",
+          "Nubi Quercia",
+          "Da affidare ad AdER",
+          "€ 3.600",
+          "Termine di pagamento + 30 giorni"
+        ],
+        [
+          "18/12/2026",
+          "Rata",
+          "AV-25-0427",
+          "Lumo Riva",
+          "In rateizzazione",
+          "€ 940",
+          "Rata scaduta da verificare"
+        ],
+        [
+          "22/12/2026",
+          "Prescrizione",
+          "AV-20-0021",
+          "Vela Bruma",
+          "Sollecitato",
+          "€ 1.250",
+          "Verificare termine impostato, predefinito 5 anni"
+        ],
+        [
+          "28/12/2026",
+          "Affidamento ad AdER",
+          "AV-26-0551",
+          "Nubi Selva",
+          "Da affidare ad AdER",
+          "€ 2.740",
+          "Predisporre affidamento"
+        ],
+        [
+          "03/01/2027",
+          "Pagamento o ricorso",
+          "AV-26-0586",
+          "Lumo Quercia",
+          "In termine",
+          "€ 1.880",
+          "Termine di 60 giorni dalla notifica"
+        ],
+        [
+          "20/01/2027",
+          "Affidamento ad AdER",
+          "AV-26-0614",
+          "Vela Riva",
+          "Da affidare ad AdER",
+          "€ 3.120",
+          "Scadenza aggregata segnalata nel riepilogo settimanale"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Tipo scadenza",
+        "Numero avviso",
+        "Contribuente",
+        "Fase",
+        "Importo residuo",
+        "Promemoria"
+      ]
+    }
+  ],
+  "layout": "cruscotto",
+  "theme": {
+    "palette": "ardesia",
+    "fonts": "istituzionale"
+  }
+}
