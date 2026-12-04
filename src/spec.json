@@ -542,6 +542,13 @@
       "description": "Pannello di dettaglio con gli avvisi collegati e i relativi dati.",
       "role": "detail",
       "pageId": "accertamenti-contabili"
+    },
+    {
+      "name": "DettaglioAvvisiCruscotto",
+      "title": "Avvisi nel dettaglio del cruscotto",
+      "description": "Avvisi selezionati per accertamento o per criterio esplicito dell’indicatore.",
+      "role": "detail",
+      "pageId": "cruscotto-riscossione"
     }
   ]
 }
