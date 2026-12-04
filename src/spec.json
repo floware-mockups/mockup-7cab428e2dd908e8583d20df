@@ -534,5 +534,14 @@
   "theme": {
     "palette": "ardesia",
     "fonts": "istituzionale"
-  }
+  },
+  "custom": [
+    {
+      "name": "DettaglioAvvisiAccertamento",
+      "title": "Avvisi collegati all’accertamento",
+      "description": "Pannello di dettaglio con gli avvisi collegati e i relativi dati.",
+      "role": "detail",
+      "pageId": "accertamenti-contabili"
+    }
+  ]
 }
