@@ -37,86 +37,100 @@
         "Ambito",
         "Indicatore",
         "Valore",
-        "Nota"
+        "Nota",
+        "Accertamento contabile"
       ],
       "rows": [
         [
           "Ufficio tributi",
           "Scadenze entro 30 giorni",
           "18 avvisi",
-          "Termini di pagamento, rate e affidamenti"
+          "Termini di pagamento, rate e affidamenti",
+          "2024/512"
         ],
         [
           "Ufficio tributi",
           "Rate scadute non pagate",
           "7 rate",
-          "Verificare rischio decadenza"
+          "Verificare rischio decadenza",
+          "2024/512"
         ],
         [
           "Ufficio tributi",
           "Da sollecitare",
           "12 avvisi",
-          "Priorità per data di scadenza"
+          "Priorità per data di scadenza",
+          "2024/512"
         ],
         [
           "Ufficio tributi",
           "Da affidare ad AdER",
           "9 avvisi",
-          "Termine di pagamento + 30 giorni"
+          "Termine di pagamento + 30 giorni",
+          "2024/512"
         ],
         [
           "Ufficio tributi",
           "Incassi da abbinare a mano",
           "4 reversali",
-          "Parziali, eccedenti o non riconosciute"
+          "Parziali, eccedenti o non riconosciute",
+          "2024/512"
         ],
         [
           "Ragioneria",
           "Residuo fino a 1 anno",
           "€ 198.300",
-          "Tributo da riscuotere"
+          "Tributo da riscuotere",
+          "2024/512"
         ],
         [
           "Ragioneria",
           "Residuo da 1 a 3 anni",
           "€ 214.900",
-          "Tributo da riscuotere"
+          "Tributo da riscuotere",
+          "2025/638"
         ],
         [
           "Ragioneria",
           "Residuo oltre 3 anni",
           "€ 161.800",
-          "Tributo da riscuotere"
+          "Tributo da riscuotere",
+          "2025/638"
         ],
         [
           "Segretario",
           "Riscossione per anno di emissione",
           "2024: 34%",
-          "Percentuale sul tributo accertato"
+          "Percentuale sul tributo accertato",
+          "2025/638"
         ],
         [
           "Segretario",
           "Riscossione per anno di emissione",
           "2025: 22%",
-          "Percentuale sul tributo accertato"
+          "Percentuale sul tributo accertato",
+          "2026/741"
         ],
         [
           "Segretario",
           "Riscossione per anno di emissione",
           "2026: 11%",
-          "Percentuale sul tributo accertato"
+          "Percentuale sul tributo accertato",
+          "2026/741"
         ],
         [
           "Segretario",
           "Avvisi a rischio prescrizione",
           "3 avvisi",
-          "Soglia configurabile: predefinita 5 anni"
+          "Soglia configurabile: predefinita 5 anni",
+          "2026/741"
         ],
         [
           "Segretario",
           "Contenzioso aperto",
           "2 avvisi · € 24.600",
-          "Importi trasferiti agli accertamenti di tipo Contenzioso"
+          "Importi trasferiti agli accertamenti di tipo Contenzioso",
+          "2026/899"
         ]
       ],
       "form": [
@@ -124,7 +138,21 @@
         "Indicatore",
         "Valore",
         "Nota"
-      ]
+      ],
+      "behavior": {
+        "v": 1,
+        "fields": [
+          {
+            "column": 4,
+            "options": [
+              "2024/512",
+              "2025/638",
+              "2026/741",
+              "2026/899"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "accertamenti-contabili",
@@ -249,7 +277,21 @@
         "Riscosso competenza",
         "Riscosso residui",
         "Residuo tributo"
-      ]
+      ],
+      "behavior": {
+        "v": 1,
+        "fields": [
+          {
+            "column": 0,
+            "options": [
+              "2024/512",
+              "2025/638",
+              "2026/741",
+              "2026/899"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "avvisi-esecutivi",
@@ -281,7 +323,8 @@
         "Accertamento collegato",
         "Notifica",
         "Tributo",
-        "Residuo totale"
+        "Residuo totale",
+        "Codice fiscale"
       ],
       "rows": [
         [
@@ -292,7 +335,8 @@
           "2024/512",
           "10/10/2024",
           "€ 1.240",
-          "€ 0"
+          "€ 0",
+          "RSSL••••••••501Z"
         ],
         [
           "AV-24-0214",
@@ -302,7 +346,8 @@
           "2024/512",
           "18/10/2024",
           "€ 2.480",
-          "€ 1.360"
+          "€ 1.360",
+          "BNCS••••••••205X"
         ],
         [
           "AV-24-0259",
@@ -312,7 +357,8 @@
           "2024/512",
           "28/10/2024",
           "€ 3.100",
-          "€ 2.860"
+          "€ 2.860",
+          "VRLB••••••••736K"
         ],
         [
           "AV-25-0312",
@@ -322,7 +368,8 @@
           "2026/899",
           "06/11/2025",
           "€ 4.200",
-          "€ 4.200"
+          "€ 4.200",
+          "QRCN••••••••273P"
         ],
         [
           "AV-25-0348",
@@ -332,7 +379,8 @@
           "2025/638",
           "14/11/2025",
           "€ 1.780",
-          "€ 1.780"
+          "€ 1.780",
+          "RVAN••••••••944T"
         ],
         [
           "AV-25-0391",
@@ -342,7 +390,8 @@
           "2025/638",
           "26/11/2025",
           "€ 980",
-          "€ 0"
+          "€ 0",
+          "SLVV••••••••612M"
         ],
         [
           "AV-26-0440",
@@ -352,7 +401,8 @@
           "2026/741",
           "12/10/2026",
           "€ 2.150",
-          "€ 2.150"
+          "€ 2.150",
+          "BRML••••••••839Q"
         ],
         [
           "AV-26-0476",
@@ -362,7 +412,8 @@
           "2026/741",
           "21/10/2026",
           "€ 3.600",
-          "€ 3.600"
+          "€ 3.600",
+          "QRCN••••••••781V"
         ],
         [
           "AV-26-0503",
@@ -372,7 +423,8 @@
           "2026/741",
           "29/10/2026",
           "€ 1.520",
-          "€ 1.120"
+          "€ 1.120",
+          "RVAR••••••••501D"
         ],
         [
           "AV-26-0538",
@@ -382,7 +434,8 @@
           "2026/899",
           "04/11/2026",
           "€ 2.800",
-          "€ 2.800"
+          "€ 2.800",
+          "SLVL••••••••205A"
         ]
       ],
       "form": [
@@ -393,8 +446,29 @@
         "Accertamento collegato",
         "Notifica",
         "Tributo",
-        "Residuo totale"
-      ]
+        "Residuo totale",
+        "Codice fiscale"
+      ],
+      "behavior": {
+        "v": 1,
+        "filters": [
+          {
+            "column": 3,
+            "kind": "values"
+          }
+        ],
+        "fields": [
+          {
+            "column": 4,
+            "options": [
+              "2024/512",
+              "2025/638",
+              "2026/741",
+              "2026/899"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "scadenze-avvisi",
@@ -425,7 +499,8 @@
         "Contribuente",
         "Fase",
         "Importo residuo",
-        "Promemoria"
+        "Promemoria",
+        "Accertamento contabile"
       ],
       "rows": [
         [
@@ -435,7 +510,8 @@
           "Nubi Selva",
           "In rateizzazione",
           "€ 1.360",
-          "Seconda rata non pagata: verificare rischio decadenza"
+          "Seconda rata non pagata: verificare rischio decadenza",
+          "2024/512"
         ],
         [
           "08/12/2026",
@@ -444,7 +520,8 @@
           "Lumo Bruma",
           "In termine",
           "€ 2.150",
-          "Termine di 60 giorni dalla notifica"
+          "Termine di 60 giorni dalla notifica",
+          "2026/741"
         ],
         [
           "10/12/2026",
@@ -453,7 +530,8 @@
           "Vela Riva",
           "In rateizzazione",
           "€ 1.120",
-          "Rata in scadenza"
+          "Rata in scadenza",
+          "2026/741"
         ],
         [
           "12/12/2026",
@@ -462,7 +540,8 @@
           "Nubi Riva",
           "Sollecitato",
           "€ 1.780",
-          "Verificare mancato pagamento"
+          "Verificare mancato pagamento",
+          "2025/638"
         ],
         [
           "15/12/2026",
@@ -471,7 +550,8 @@
           "Nubi Quercia",
           "Da affidare ad AdER",
           "€ 3.600",
-          "Termine di pagamento + 30 giorni"
+          "Termine di pagamento + 30 giorni",
+          "2026/741"
         ],
         [
           "18/12/2026",
@@ -480,7 +560,8 @@
           "Lumo Riva",
           "In rateizzazione",
           "€ 940",
-          "Rata scaduta da verificare"
+          "Rata scaduta da verificare",
+          "2025/638"
         ],
         [
           "22/12/2026",
@@ -489,7 +570,8 @@
           "Vela Bruma",
           "Sollecitato",
           "€ 1.250",
-          "Verificare termine impostato, predefinito 5 anni"
+          "Verificare termine impostato, predefinito 5 anni",
+          "2024/512"
         ],
         [
           "28/12/2026",
@@ -498,7 +580,8 @@
           "Nubi Selva",
           "Da affidare ad AdER",
           "€ 2.740",
-          "Predisporre affidamento"
+          "Predisporre affidamento",
+          "2026/741"
         ],
         [
           "03/01/2027",
@@ -507,7 +590,8 @@
           "Lumo Quercia",
           "In termine",
           "€ 1.880",
-          "Termine di 60 giorni dalla notifica"
+          "Termine di 60 giorni dalla notifica",
+          "2026/741"
         ],
         [
           "20/01/2027",
@@ -516,7 +600,8 @@
           "Vela Riva",
           "Da affidare ad AdER",
           "€ 3.120",
-          "Scadenza aggregata segnalata nel riepilogo settimanale"
+          "Scadenza aggregata segnalata nel riepilogo settimanale",
+          "2026/741"
         ]
       ],
       "form": [
@@ -527,7 +612,21 @@
         "Fase",
         "Importo residuo",
         "Promemoria"
-      ]
+      ],
+      "behavior": {
+        "v": 1,
+        "fields": [
+          {
+            "column": 7,
+            "options": [
+              "2024/512",
+              "2025/638",
+              "2026/741",
+              "2026/899"
+            ]
+          }
+        ]
+      }
     }
   ],
   "layout": "cruscotto",
